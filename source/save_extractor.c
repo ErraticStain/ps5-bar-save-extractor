@@ -342,7 +342,7 @@ int main(void) {
 
     for (int i = 0; i < total_files; i++) {
         save_kind kind = classify_save_path(file_list[i].path);
-        if (kind == SAVE_KIND_NONE)
+        if (kind == SAVE_KIND_NONE || !strstr(file_list[i].path, "PPSA01547"))
             continue;
 
         matched++;
