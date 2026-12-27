@@ -17,11 +17,11 @@ jobs:
       - name: Checkout fork
         uses: actions/checkout@v4
 
-      - name: Checkout PS5 Payload SDK v0.42
+      - name: Checkout PS5 Payload SDK (14.23)
         uses: actions/checkout@v4
         with:
           repository: ps5-payload-dev/sdk
-          ref: v0.42
+          ref: dfcd88c5b30c6afd60a8ee771e46fef23e6a6aa0
           path: .ps5-sdk-src
 
       - name: Install build prerequisites
